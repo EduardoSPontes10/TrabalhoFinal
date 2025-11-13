@@ -1,0 +1,38 @@
+﻿@model FiveMotors.Models.Veiculo
+
+@{
+    ViewData["Title"] = "Delete";
+    Layout = "/Views/Shared/_Layout_Adm.cshtml";
+}
+
+<h1 class="text-center text-danger fw-bold text-uppercase">Deletar veículo</h1>
+
+<h4 class="text-center">Tem certeza que deseja excluir este veículo?</h4>
+
+<div class="container d-flex justify-content-center align-items-center flex-column text-center my-4">
+    <dl class="w50">
+        <dt>Marca</dt>
+        <dd>@Model.Marca</dd>
+
+        <dt>Modelo</dt>
+        <dd>@Model.Modelo</dd>
+
+        <dt>Ano</dt>
+        <dd>@Model.Ano</dd>
+
+        <dt>Preço</dt>
+        <dd>@Model.Preco</dd>
+
+        <dt>Descrição</dt>
+        <dd>@Model.Descricao</dd>
+
+        <dt>Estoque</dt>
+        <dd>@Model.Estoque</dd>
+    </dl>
+</div>
+
+<form asp-action="Delete" class="form-group text-center p-3 m-lg-2 me -2">
+    <input type="hidden" asp-for="VeiculosId" />
+    <button type="submit" class="btn text-white" style="background-color: #25d366;">Excluir</button>
+    <a asp-action="Index" class="btn btn-secondary ms-2">Cancelar</a>
+</form>

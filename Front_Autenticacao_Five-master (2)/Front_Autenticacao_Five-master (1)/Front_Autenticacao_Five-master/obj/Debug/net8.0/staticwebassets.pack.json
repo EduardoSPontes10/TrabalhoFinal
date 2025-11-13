@@ -1,0 +1,301 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\FiveMotors.bundle.scp.css",
+      "PackagePath": "staticwebassets\\FiveMotors.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\css\\FiveMotors.css",
+      "PackagePath": "staticwebassets\\css\\FiveMotors.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\favicon01.ico",
+      "PackagePath": "staticwebassets\\favicon01.ico"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\img\\Carro01.png",
+      "PackagePath": "staticwebassets\\img\\Carro01.png"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\img\\Chevrolet_simple_logo 1.png",
+      "PackagePath": "staticwebassets\\img\\Chevrolet_simple_logo 1.png"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\img\\Logo.png",
+      "PackagePath": "staticwebassets\\img\\Logo.png"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\img\\QuemSomos01.jpg",
+      "PackagePath": "staticwebassets\\img\\QuemSomos01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\img\\cadastro01.png",
+      "PackagePath": "staticwebassets\\img\\cadastro01.png"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\img\\jeep-76 1.png",
+      "PackagePath": "staticwebassets\\img\\jeep-76 1.png"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\img\\login01.png",
+      "PackagePath": "staticwebassets\\img\\login01.png"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\img\\nissan-logo-0-2 1.png",
+      "PackagePath": "staticwebassets\\img\\nissan-logo-0-2 1.png"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\img\\seta-para-baixo01.png",
+      "PackagePath": "staticwebassets\\img\\seta-para-baixo01.png"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\js\\FiveMotors.js",
+      "PackagePath": "staticwebassets\\js\\FiveMotors.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\LICENSE01",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.min.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid01.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.min.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot01.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.min.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities01.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap01.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap01.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap01.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap01.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap01.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap01.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap01.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap01.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap01.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap01.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap01.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap01.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap01.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap01.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap01.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap01.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap01.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap01.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap01.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap01.js.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap01.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap01.min.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap01.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap01.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\jquery-validation-unobtrusive01\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive01\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\jquery-validation-unobtrusive01\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive01\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\jquery-validation-unobtrusive01\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive01\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\jquery-validation\\LICENSE01.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE01.md"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods01.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods01.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods01.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods01.min.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate01.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate01.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate01.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate01.min.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\jquery01\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery01\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\jquery01\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery01\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\jquery01\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery01\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\SENAI3EM\\Downloads\\Front_Autenticacao_Five-master (2)\\Front_Autenticacao_Five-master (1)\\Front_Autenticacao_Five-master\\wwwroot\\lib\\jquery01\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery01\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.FiveMotors.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.FiveMotors.props",
+      "PackagePath": "build\\FiveMotors.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.FiveMotors.props",
+      "PackagePath": "buildMultiTargeting\\FiveMotors.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.FiveMotors.props",
+      "PackagePath": "buildTransitive\\FiveMotors.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
